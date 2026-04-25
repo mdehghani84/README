@@ -1,19 +1,19 @@
 # 👋 Hi, I'm Mohammad Mahdi Dehghani
 
-🚀 **AI Specialist | LLM & Computer Vision Enthusiast**
+🚀 **AI Engineer | LLM & Computer Vision Specialist**
 
 ---
 
 ### 🌟 About Me
-Passionate about **Artificial Intelligence**, with hands-on experience in **Large Language Models (LLMs)**, **Computer Vision**, and **Agent Systems**. I focus on designing smart, real-world AI solutions while continuously exploring cutting-edge tools, frameworks, and research.  
+A dedicated professional in **Artificial Intelligence**, with experience in **Large Language Models (LLMs)**, **Computer Vision**. My focus lies in architecting intelligent, real-world AI solutions, continuously engaging with cutting-edge tools, frameworks, and research to drive innovation.
 
-- 🔹 Experienced in **Machine Learning, Deep Learning, and AI-driven applications**  
-- 🔹 Skilled in **vision-based AI solutions** and **language model innovations**  
-- 🔹 Driven by creativity and practical problem-solving  
+- 🔹 Proficient in **Machine Learning, Deep Learning, and advanced AI-driven applications**
+- 🔹 Skilled in developing **vision-based AI solutions** and pioneering **language model innovations**
+- 🔹 Driven by analytical creativity and robust problem-solving methodologies
 
 ---
 
-### 🛠 Tech Stack
+### 🛠 Technical Expertise
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
@@ -26,9 +26,9 @@ Passionate about **Artificial Intelligence**, with hands-on experience in **Larg
 ---
 
 ### 📫 Connect with Me
-- 📧 Email: [mahdi.dehghani1426@gmail.com](mailto:mahdi.dehghani1426@gmail.com)  
-- 💼 LinkedIn: [linkedin.com/in/mmd1426](https://linkedin.com/in/mmd1426)  
+- 📧 Email: [mahdi.dehghani1426@gmail.com](mailto:mahdi.dehghani1426@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/mmd1426](https://linkedin.com/in/mdehghani84)
 
 ---
 
-⭐ **"AI is not just about machines; it's about enhancing human potential."**
+⭐ **"Artificial intelligence is not merely about replicating human thought, but about augmenting human capability and understanding."**
