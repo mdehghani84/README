@@ -27,7 +27,7 @@ A dedicated professional in **Artificial Intelligence**, with experience in **La
 
 ### 📫 Connect with Me
 - 📧 Email: [mahdi.dehghani1426@gmail.com](mailto:mahdi.dehghani1426@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/mmd1426](https://linkedin.com/in/mdehghani84)
+- 💼 LinkedIn: [linkedin.com/in/mdehghani84](https://linkedin.com/in/mdehghani84)
 
 ---
 
