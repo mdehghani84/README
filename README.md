@@ -9,21 +9,14 @@
 <br/>
 
 <!-- MODERN ICON ROW (ICONS8) -->
-<a href="https://github.com/mdehghani84" title="GitHub">
-  <img src="https://img.icons8.com/fluency/96/github.png" height="44" alt="GitHub" />
-</a>
-&nbsp;&nbsp;
-<a href="https://linkedin.com/in/mdehghani84" title="LinkedIn">
-  <img src="https://img.icons8.com/fluency/96/linkedin.png" height="44" alt="LinkedIn" />
-</a>
-&nbsp;&nbsp;
-<a href="https://mdehghani.ir" title="Website">
-  <img src="https://img.icons8.com/color/48/geography.png" height="44" alt="Website" />
-</a>
-&nbsp;&nbsp;
-<a href="mailto:mahdi.dehghani1426@gmail.com" title="Email">
-  <img src="https://img.icons8.com/fluency/96/gmail.png" height="44" alt="Email" />
-</a>
+<table>
+  <tr>
+    <td align="center" width="64"><a href="https://github.com/mdehghani84" title="GitHub"><img src="https://img.icons8.com/fluency/96/github.png" height="44" alt="GitHub" /></a></td>
+    <td align="center" width="64"><a href="https://linkedin.com/in/mdehghani84" title="LinkedIn"><img src="https://img.icons8.com/fluency/96/linkedin.png" height="44" alt="LinkedIn" /></a></td>
+    <td align="center" width="64"><a href="https://mdehghani.ir" title="Website"><img src="https://img.icons8.com/color/48/geography.png" height="44" alt="Website" /></a></td>
+    <td align="center" width="64"><a href="mailto:mahdi.dehghani1426@gmail.com" title="Email"><img src="https://img.icons8.com/fluency/96/gmail.png" height="44" alt="Email" /></a></td>
+  </tr>
+</table>
 
 </div>
 
@@ -31,7 +24,7 @@
 
 ---
 
-> **Focus:** Designing intelligent systems that bridge research models and reliable, **Production AI** software.
+> **Focus:** Turning vision and language models into low-latency, maintainable **Production AI** systems.
 
 <br/>
 
@@ -41,20 +34,20 @@
 
 <table>
   <tr>
-    <th width="25%">Layer</th>
-    <th width="75%">Focus</th>
+    <th width="24%">Layer</th>
+    <th width="76%">Focus</th>
   </tr>
   <tr>
     <td><strong>Perception</strong></td>
-    <td>Visual recognition, image embeddings, similarity search, and document OCR</td>
+    <td>Visual recognition, embeddings, semantic retrieval, and document understanding</td>
   </tr>
   <tr>
     <td><strong>Reasoning</strong></td>
-    <td>Large language models, VLMs, RAG pipelines, and tool-use integration</td>
+    <td>LLMs, VLMs, grounded RAG workflows, and tool-augmented pipelines</td>
   </tr>
   <tr>
     <td><strong>Delivery</strong></td>
-    <td>Async inference APIs, containerized services, caching, and persistence</td>
+    <td>Async inference APIs, containerized services, caching, and reliable storage</td>
   </tr>
 </table>
 
@@ -68,9 +61,9 @@
 <summary><strong>▸ Vision & Multimodal Systems</strong></summary>
 <br/>
 
-- Model fine-tuning, evaluation, and optimized inference graph export (`ONNX`).
-- Image processing, feature extraction, and visual embedding pipelines.
-- End-to-end multimodal document parsing and structured information extraction.
+- Fine-tuning, benchmarking, and exporting optimized inference graphs (`ONNX`).
+- Representation learning, visual embeddings, and similarity search pipelines.
+- End-to-end multimodal document parsing and structured data extraction.
 
 </details>
 
@@ -78,9 +71,9 @@
 <summary><strong>▸ LLM & Applied AI</strong></summary>
 <br/>
 
-- Grounded Retrieval-Augmented Generation (`RAG`) architectures with vector search (`Qdrant`).
-- Connecting vision-language models and structured outputs into software pipelines.
-- OpenAI-compatible model serving and prompt engineering workflows.
+- Grounded `RAG` pipelines backed by vector indexing (`Qdrant`) and retrieval tuning.
+- Multimodal reasoning flows combining vision encoders with structured outputs.
+- OpenAI-compatible serving, prompt versioning, and reliable tool calling.
 
 </details>
 
@@ -88,8 +81,8 @@
 <summary><strong>▸ Backend & Infrastructure</strong></summary>
 <br/>
 
-- REST and async inference services built with `FastAPI`.
-- Reproducible multi-container deployments with `Docker`, `PostgreSQL`, `Redis`, and `Nginx`.
+- High-throughput async APIs and inference gateways with `FastAPI`.
+- Reproducible multi-service deployments using `Docker`, `PostgreSQL`, `Redis`, and `Nginx`.
 
 </details>
 
@@ -120,7 +113,7 @@
 <!-- RELIABLE FOOTER -->
 <div align="center">
 
-<sub><strong>Open to AI engineering, applied research, and technical collaborations.</strong></sub>
+<sub><strong>Open to AI engineering roles, applied research, and technical collaborations.</strong></sub>
 
 <br/><br/>
 
