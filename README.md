@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:090D16,45:1E293B,100:0284C7&text=Mohammad%20Mahdi%20Dehghani&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%20%C2%B7%20%20Computer%20Vision%20%20%C2%B7%20%20LLM%20Systems%20%20%C2%B7%20%20Production%20AI&descSize=13&descAlignY=58&animation=fadeIn" alt="Hero Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:090D16,45:1E293B,100:0284C7&text=Mohammad%20Mahdi%20Dehghani&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20Software%20Engineer%20%20%C2%B7%20%20Computer%20Vision%20%20%C2%B7%20%20LLM%20Systems%20%20%C2%B7%20%20Production%20AI&descSize=13&descAlignY=58&animation=fadeIn" alt="Hero Banner" />
 
 <!-- ANIMATED TAGLINE -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3800&pause=1400&color=38BDF8&background=00000000&center=true&vCenter=true&width=680&lines=Research+%E2%86%92+Engineering+%E2%86%92+Production+AI.;Computer+Vision+%7C+VLMs+%7C+LLM+Pipelines.;Building+Reliable%2C+Scalable+AI+Systems." alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3800&pause=1400&color=38BDF8&background=00000000&center=true&vCenter=true&width=680&lines=Research+%E2%86%92+Software+Engineering+%E2%86%92+Production+AI.;Computer+Vision+%7C+VLMs+%7C+LLM+Pipelines.;Building+Reliable%2C+Scalable+AI+Systems." alt="Typing Animation" />
 
 <br/>
 
@@ -17,28 +17,12 @@
   <img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn" />
 </a>
 &nbsp;&nbsp;
-<a href="https://mdehghani.ir" title="Website / Portfolio">
-  <img src="https://skillicons.dev/icons?i=html" height="44" alt="Website" />
+<a href="https://mdehghani.ir" title="Website">
+  <img src="https://img.icons8.com/fluency/96/globe.png" height="44" alt="Website" />
 </a>
 &nbsp;&nbsp;
 <a href="mailto:mahdi.dehghani1426@gmail.com" title="Email">
   <img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email" />
-</a>
-
-<br/><br/>
-
-<!-- SLEEK PILL LINKS WITH OFFICIAL ICONS -->
-<a href="https://github.com/mdehghani84">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Badge" />
-</a>
-<a href="https://linkedin.com/in/mdehghani84">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
-</a>
-<a href="https://mdehghani.ir">
-  <img src="https://img.shields.io/badge/Website-0F172A?style=flat-square&logo=googlechrome&logoColor=white" alt="Website Badge" />
-</a>
-<a href="mailto:mahdi.dehghani1426@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Badge" />
 </a>
 
 </div>
@@ -47,7 +31,7 @@
 
 ---
 
-> **Focus:** Designing intelligent systems that bridge research models and reliable, **Production AI** software.
+> **Focus:** Bridging **AI research** and **Software Engineering** to build reliable, **Production AI** systems.
 
 <br/>
 
@@ -55,24 +39,20 @@
 
 <table>
   <tr>
-    <th width="20%">Layer</th>
-    <th width="42%">Focus</th>
-    <th width="38%">Stack</th>
+    <th width="25%">Layer</th>
+    <th width="75%">Focus</th>
   </tr>
   <tr>
     <td><strong>Perception</strong></td>
-    <td>Visual recognition, image embeddings, similarity search, and document OCR</td>
-    <td><code>PyTorch</code> <code>OpenCV</code> <code>ONNX</code></td>
+    <td>Computer vision, visual recognition, detection, embeddings, and multimodal understanding</td>
   </tr>
   <tr>
     <td><strong>Reasoning</strong></td>
-    <td>Large language models, VLMs, RAG pipelines, and tool-use integration</td>
-    <td><code>Transformers</code> <code>Qdrant</code> <code>MCP</code></td>
+    <td>Large language models, VLMs, grounded RAG pipelines, and tool-use integration</td>
   </tr>
   <tr>
     <td><strong>Delivery</strong></td>
-    <td>Async inference APIs, containerized services, caching, and persistence</td>
-    <td><code>FastAPI</code> <code>Docker</code> <code>PostgreSQL</code> <code>Redis</code> <code>Nginx</code></td>
+    <td>Software engineering, REST APIs, containerized services, caching, and persistence</td>
   </tr>
 </table>
 
@@ -84,9 +64,9 @@
 <summary><strong>▸ Vision & Multimodal Systems</strong></summary>
 <br/>
 
+- Designing end-to-end visual recognition, object detection, and image understanding pipelines.
 - Model fine-tuning, evaluation, and optimized inference graph export (`ONNX`).
-- Image processing, feature extraction, and visual embedding pipelines.
-- End-to-end OCR and structured document understanding workflows.
+- Visual embeddings, similarity search, and structured document & image parsing workflows.
 
 </details>
 
@@ -101,10 +81,11 @@
 </details>
 
 <details>
-<summary><strong>▸ Backend & Infrastructure</strong></summary>
+<summary><strong>▸ Software Engineering & Infrastructure</strong></summary>
 <br/>
 
-- REST and async inference services built with `FastAPI`.
+- Clean, maintainable backend architecture and **REST API** development (`FastAPI`).
+- Integrating AI models into real-world software products with caching, queues, and async workflows.
 - Reproducible multi-container deployments with `Docker`, `PostgreSQL`, `Redis`, and `Nginx`.
 
 </details>
@@ -136,7 +117,7 @@
 <!-- RELIABLE FOOTER -->
 <div align="center">
 
-<sub><strong>Open to AI engineering, applied research, and technical collaborations.</strong></sub>
+<sub><strong>Open to AI engineering, software engineering, and technical collaborations.</strong></sub>
 
 <br/><br/>
 
