@@ -8,13 +8,13 @@
 
 <br/>
 
-<!-- MODERN ICON ROW (GITHUB / LINKEDIN / WEBSITE / EMAIL) -->
+<!-- MODERN ICON ROW (ICONS8) -->
 <a href="https://github.com/mdehghani84" title="GitHub">
-  <img src="https://skillicons.dev/icons?i=github" height="44" alt="GitHub" />
+  <img src="https://img.icons8.com/fluency/96/github.png" height="44" alt="GitHub" />
 </a>
 &nbsp;&nbsp;
 <a href="https://linkedin.com/in/mdehghani84" title="LinkedIn">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn" />
+  <img src="https://img.icons8.com/fluency/96/linkedin.png" height="44" alt="LinkedIn" />
 </a>
 &nbsp;&nbsp;
 <a href="https://mdehghani.ir" title="Website">
@@ -22,7 +22,7 @@
 </a>
 &nbsp;&nbsp;
 <a href="mailto:mahdi.dehghani1426@gmail.com" title="Email">
-  <img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email" />
+  <img src="https://img.icons8.com/fluency/96/gmail.png" height="44" alt="Email" />
 </a>
 
 </div>
