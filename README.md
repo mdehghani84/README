@@ -18,7 +18,7 @@
 </a>
 &nbsp;&nbsp;
 <a href="https://mdehghani.ir" title="Website">
-  <img src="https://img.icons8.com/fluency/96/globe.png" height="44" alt="Website" />
+  <img src="https://img.icons8.com/color/48/geography.png" height="44" alt="Website" />
 </a>
 &nbsp;&nbsp;
 <a href="mailto:mahdi.dehghani1426@gmail.com" title="Email">
