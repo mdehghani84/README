@@ -1,10 +1,9 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:090D16,45:1E293B,100:0284C7&text=Mohammad%20Mahdi%20Dehghani&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20Software%20Engineer%20%20%C2%B7%20%20Computer%20Vision%20%20%C2%B7%20%20LLM%20Systems%20%20%C2%B7%20%20Production%20AI&descSize=13&descAlignY=58&animation=fadeIn" alt="Hero Banner" />
+<!-- RELIABLE ANIMATED HERO HEADER -->
+<h1>Mohammad Mahdi Dehghani</h1>
 
-<!-- ANIMATED TAGLINE -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3800&pause=1400&color=38BDF8&background=00000000&center=true&vCenter=true&width=680&lines=Research+%E2%86%92+Software+Engineering+%E2%86%92+Production+AI.;Computer+Vision+%7C+VLMs+%7C+LLM+Pipelines.;Building+Reliable%2C+Scalable+AI+Systems." alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3500&pause=1200&color=0284C7&background=00000000&center=true&vCenter=true&width=720&lines=AI+%26+Software+Engineer+%C2%B7+Computer+Vision+%C2%B7+LLM+Systems;Research+%E2%86%92+Software+Engineering+%E2%86%92+Production+AI.;Building+Reliable%2C+Scalable+AI+Systems." alt="Animated Tagline" />
 
 <br/>
 
@@ -96,8 +95,8 @@
 
 <div align="center">
 
-<!-- OFFICIAL COLORED SKILL ICONS -->
-<img src="https://skillicons.dev/icons?i=python,pytorch,opencv,sklearn,fastapi,docker,postgres,redis,linux,git&perline=5" alt="Core Stack Icons" />
+<!-- CORE ICONS (OPENCV REMOVED, HUGGING FACE ADDED) -->
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,docker,postgres,redis,linux,git&perline=5" alt="Core Stack Icons" />
 
 <br/><br/>
 
@@ -118,9 +117,5 @@
 <div align="center">
 
 <sub><strong>Open to AI engineering, software engineering, and technical collaborations.</strong></sub>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:0284C7,55:1E293B,100:090D16&reversal=true" alt="Footer Wave" />
 
 </div>
