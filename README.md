@@ -8,7 +8,7 @@
 
 <br/>
 
-<!-- MODERN ICON ROW (GITHUB / LINKEDIN / PORTFOLIO / EMAIL) -->
+<!-- MODERN ICON ROW (GITHUB / LINKEDIN / WEBSITE / EMAIL) -->
 <a href="https://github.com/mdehghani84" title="GitHub">
   <img src="https://skillicons.dev/icons?i=github" height="44" alt="GitHub" />
 </a>
@@ -17,8 +17,8 @@
   <img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn" />
 </a>
 &nbsp;&nbsp;
-<a href="https://mdehghani.ir" title="Portfolio">
-  <img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" height="44" alt="Portfolio" />
+<a href="https://mdehghani.ir" title="Website / Portfolio">
+  <img src="https://skillicons.dev/icons?i=html" height="44" alt="Website" />
 </a>
 &nbsp;&nbsp;
 <a href="mailto:mahdi.dehghani1426@gmail.com" title="Email">
@@ -35,7 +35,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
 </a>
 <a href="https://mdehghani.ir">
-  <img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=safari&logoColor=38BDF8" alt="Portfolio Badge" />
+  <img src="https://img.shields.io/badge/Website-0F172A?style=flat-square&logo=googlechrome&logoColor=white" alt="Website Badge" />
 </a>
 <a href="mailto:mahdi.dehghani1426@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Badge" />
