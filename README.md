@@ -1,128 +1,118 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=210&color=0:060913,45:0F2942,100:0284C7&text=Mohammad%20Mahdi%20Dehghani&fontSize=36&fontColor=F8FAFC&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20LLM%20Systems%20%E2%80%A2%20Production%20ML&descSize=13&descAlignY=60&animation=fadeIn" alt="Hero Banner" />
+<!-- HERO BANNER (MONOCHROME) -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:0A0A0A,50:171717,100:262626&text=MOHAMMAD%20MAHDI%20DEHGHANI&fontSize=30&fontColor=FAFAFA&fontAlignY=40&desc=AI%20Engineer%20%20%C2%B7%20%20Computer%20Vision%20%20%C2%B7%20%20LLM%20Systems&descSize=13&descAlignY=62&animation=fadeIn" alt="Hero Banner" />
 
-<!-- ANIMATED TAGLINE -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3800&pause=1400&color=38BDF8&background=06091300&center=true&vCenter=true&width=720&lines=From+Research+Weights+to+Dockerized+Production.;Computer+Vision+%7C+VLMs+%7C+OCR+%7C+LLM+Pipelines.;Shipping+Reliable+AI+Products+%26+APIs." alt="Typing Animation" />
+<!-- MINIMAL TYPING ANIMATION -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=4000&pause=1600&color=A3A3A3&background=00000000&center=true&vCenter=true&width=640&lines=Research+%E2%86%92+Engineering+%E2%86%92+Production.;Computer+Vision+%7C+VLMs+%7C+LLM+Pipelines.;Minimal+architecture.+Reliable+systems." alt="Typing Animation" />
 
 <br/>
 
-<!-- QUICK ACTION PILLS -->
+<!-- MONOCHROME ACTION PILLS -->
 <a href="https://github.com/mdehghani84">
-  <img src="https://img.shields.io/badge/GitHub-mdehghani84-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-mdehghani84-171717?style=for-the-badge&logo=github&logoColor=FAFAFA" alt="GitHub" />
 </a>
 <a href="https://linkedin.com/in/mdehghani84">
-  <img src="https://img.shields.io/badge/LinkedIn-Profile-0369A1?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-Profile-262626?style=for-the-badge&logo=linkedin&logoColor=FAFAFA" alt="LinkedIn" />
 </a>
 <a href="https://mdehghani.ir">
-  <img src="https://img.shields.io/badge/Portfolio-mdehghani.ir-0F172A?style=for-the-badge&logo=googlechrome&logoColor=7DD3FC" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-mdehghani.ir-171717?style=for-the-badge&logo=googlechrome&logoColor=D4D4D4" alt="Portfolio" />
 </a>
 <a href="mailto:mahdi.dehghani1426@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Direct-1E293B?style=for-the-badge&logo=gmail&logoColor=F8FAFC" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-Contact-262626?style=for-the-badge&logo=gmail&logoColor=FAFAFA" alt="Email" />
 </a>
 
 </div>
-
----
-
-### Telemetry & Consistency
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mdehghani84&theme=transparent&hide_border=true&title_color=38BDF8&text_color=CBD5E1&icon_color=0EA5E9&hide=stars&show_icons=true" alt="GitHub Stats" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdehghani84&layout=donut&theme=transparent&hide_border=true&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
 
 <br/>
 
-<img width="82%" src="https://streak-stats.demolab.com?user=mdehghani84&theme=transparent&hide_border=true&ring=38BDF8&fire=0EA5E9&currStreakLabel=E2E8F0&sideNums=F8FAFC&sideLabels=94A3B8&dates=64748B" alt="Contribution Streak" />
-
-</div>
-
 ---
 
-### Architecture Snapshot
+> *Designing intelligent systems that bridge research models and reliable, production-grade software.*
 
-> **Thesis:** A model is only useful when it survives latency budgets, messy real-world inputs, and container restarts.
+<br/>
+
+### Architecture
 
 <table>
   <tr>
-    <th width="22%">Layer</th>
-    <th width="38%">What I Build</th>
-    <th width="40%">Core Tooling</th>
+    <th width="20%">Layer</th>
+    <th width="42%">Focus</th>
+    <th width="38%">Stack</th>
   </tr>
   <tr>
     <td><strong>Perception</strong></td>
-    <td>Detection, classification, embeddings, similarity search, and Persian/document OCR</td>
-    <td><code>PyTorch</code> <code>OpenCV</code> <code>ONNX</code> <code>SwinV2</code> <code>YOLOv8</code> <code>Surya OCR</code></td>
+    <td>Visual recognition, image embeddings, similarity search, and document OCR</td>
+    <td><code>PyTorch</code> <code>OpenCV</code> <code>ONNX</code></td>
   </tr>
   <tr>
     <td><strong>Reasoning</strong></td>
-    <td>RAG pipelines, VLMs, structured extraction, agentic tool calling, evaluation</td>
+    <td>Large language models, VLMs, RAG pipelines, and tool-use integration</td>
     <td><code>Transformers</code> <code>Qdrant</code> <code>MCP</code></td>
   </tr>
   <tr>
     <td><strong>Delivery</strong></td>
-    <td>Async inference APIs, queues, object storage, auth, observability</td>
-    <td><code>FastAPI</code> <code>Docker</code> <code>PostgreSQL</code> <code>Redis</code> <code>MinIO</code> <code>Nginx</code></td>
+    <td>Async inference APIs, containerized services, caching, and persistence</td>
+    <td><code>FastAPI</code> <code>Docker</code> <code>PostgreSQL</code> <code>Redis</code> <code>Nginx</code></td>
   </tr>
 </table>
 
----
-
-### Interactive Matrix
-
-<details>
-<summary><strong>▸ Vision & Multimodal Craft</strong> — click to inspect capabilities</summary>
 <br/>
 
-- Fine-tuning backbones (`SwinV2`, vision encoders) and exporting optimized inference graphs (`ONNX`).
-- Multi-stage document & OCR pipelines with pre-capture quality checks and structured output formatting.
-- Visual embeddings for deduplication, visual search, and cross-modal retrieval.
+### Capabilities
+
+<details>
+<summary><strong>— Vision & Multimodal Systems</strong></summary>
+<br/>
+
+- Model fine-tuning, evaluation, and optimized inference graph export (`ONNX`).
+- Image processing, feature extraction, and visual embedding pipelines.
+- End-to-end OCR and structured document understanding workflows.
 
 </details>
 
 <details>
-<summary><strong>▸ LLM & Applied AI Systems</strong> — click to inspect capabilities</summary>
+<summary><strong>— LLM & Applied AI</strong></summary>
 <br/>
 
-- Grounded RAG architectures, chunking/reranking strategies, and prompt/policy versioning.
-- Bridging VLMs, STT/TTS, and text models into cohesive user-facing workflows.
-- Tool-use integration and OpenAI-compatible service layers.
+- Grounded Retrieval-Augmented Generation (`RAG`) architectures with vector search (`Qdrant`).
+- Connecting vision-language models and structured outputs into software pipelines.
+- OpenAI-compatible model serving and prompt engineering workflows.
 
 </details>
 
 <details>
-<summary><strong>▸ Production Engineering</strong> — click to inspect capabilities</summary>
+<summary><strong>— Backend & Infrastructure</strong></summary>
 <br/>
 
-- Containerized microservices with `Docker Compose`, reverse proxying, and environment isolation.
-- Caching, background workers, relational persistence, and S3-compatible media storage.
+- REST and async inference services built with `FastAPI`.
+- Reproducible multi-container deployments with `Docker`, `PostgreSQL`, `Redis`, and `Nginx`.
 
 </details>
 
----
+<br/>
 
-### Stack Wall
+### Core Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,opencv,fastapi,docker,postgres,redis,linux,git,react,ts,sklearn&perline=6&theme=dark" alt="Core Stack Icons" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,opencv,sklearn,fastapi,docker,postgres,redis,linux,git&perline=5&theme=dark" alt="Core Stack Icons" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=0B1120" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=FFFFFF" alt="ONNX Runtime" />
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=FFFFFF" alt="Qdrant" />
-<img src="https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=FFFFFF" alt="MinIO" />
-<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=FFFFFF" alt="Nginx" />
+<img src="https://img.shields.io/badge/Hugging%20Face-171717?style=flat-square&logo=huggingface&logoColor=FAFAFA" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/ONNX%20Runtime-171717?style=flat-square&logo=onnx&logoColor=FAFAFA" alt="ONNX Runtime" />
+<img src="https://img.shields.io/badge/Qdrant-171717?style=flat-square&logoColor=FAFAFA" alt="Qdrant" />
+<img src="https://img.shields.io/badge/Nginx-171717?style=flat-square&logo=nginx&logoColor=FAFAFA" alt="Nginx" />
 
 </div>
+
+<br/>
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=76&color=0:0284C7,55:0F2942,100:060913&section=footer&text=Open%20to%20AI%20engineering%20roles%2C%20applied%20research%2C%20and%20technical%20collaborations&fontSize=13&fontColor=E2E8F0" alt="Footer Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=68&color=0:262626,50:171717,100:0A0A0A&section=footer&text=OPEN%20TO%20AI%20ENGINEERING%20%26%20COLLABORATION&fontSize=12&fontColor=A3A3A3" alt="Footer Banner" />
 
 </div>
