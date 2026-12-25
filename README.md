@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- HERO BANNER (WAVY STYLE LIKE ORIGINAL) -->
+<!-- HERO BANNER -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=205&color=0:080B16,50:102B4C,100:0284C7&text=Mohammad%20Mahdi%20Dehghani&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20Software%20Engineer%20%7C%20Computer%20Vision%20%7C%20LLM%20Systems%20%7C%20Production%20AI&descSize=13&descAlignY=58" alt="Hero Banner" />
 
 <!-- ANIMATED TAGLINE -->
@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<!-- MODERN ICON ROW (GITHUB / LINKEDIN / WEBSITE / EMAIL) -->
+<!-- SOCIAL & CONTACT ICONS (UNIFORM HEIGHT, NO STRETCHED BADGE) -->
 <a href="https://github.com/mdehghani84" title="GitHub">
   <img src="https://skillicons.dev/icons?i=github" height="44" alt="GitHub" />
 </a>
@@ -18,7 +18,7 @@
 </a>
 &nbsp;&nbsp;
 <a href="https://mdehghani.ir" title="Website">
-  <img src="https://img.shields.io/badge/Website-0284C7?style=for-the-badge&logo=internetexplorer&logoColor=white" height="44" alt="Website" />
+  <img src="https://img.shields.io/badge/-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" height="44" alt="Website" />
 </a>
 &nbsp;&nbsp;
 <a href="mailto:mahdi.dehghani1426@gmail.com" title="Email">
@@ -43,10 +43,10 @@
 
 ### Architecture
 
-<table width="85%">
+<table>
   <tr>
-    <th width="22%">Layer</th>
-    <th width="78%">Focus</th>
+    <th align="left">Layer</th>
+    <th align="left">Focus</th>
   </tr>
   <tr>
     <td><strong>Perception</strong></td>
@@ -104,17 +104,32 @@
 
 <div align="center">
 
-<!-- CORE STACK ICONS -->
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,docker,postgres,redis,linux,git&perline=5" alt="Core Stack Icons" />
+<!-- ROW 1: 5 UNIFORM SQUARE ICONS (OPENCV REMOVED) -->
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,docker&perline=5" alt="Core Stack Row 1" />
+
+<br/>
+
+<!-- ROW 2: 4 UNIFORM SQUARE ICONS -->
+<img src="https://skillicons.dev/icons?i=postgres,redis,linux,git&perline=4" alt="Core Stack Row 2" />
 
 <br/><br/>
 
-<!-- COLORED ECOSYSTEM BADGES (INCLUDING HUGGING FACE) -->
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=181717" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime" />
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
-<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-<img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
+<!-- ECOSYSTEM BADGES (HUGGING FACE KEPT HERE IN ITS NATIVE BADGE STYLE) -->
+<a href="https://huggingface.co">
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=181717" alt="Hugging Face" />
+</a>
+<a href="https://onnxruntime.ai">
+  <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime" />
+</a>
+<a href="https://qdrant.tech">
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+</a>
+<a href="https://nginx.org">
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+</a>
+<a href="https://modelcontextprotocol.io">
+  <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
+</a>
 
 </div>
 
