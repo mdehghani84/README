@@ -1,28 +1,44 @@
 <div align="center">
 
-<!-- RELIABLE INLINE SVG HERO BANNER (NEVER BREAKS) -->
-<img width="100%" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='210' viewBox='0 0 1200 210'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23080B16'/%3E%3Cstop offset='50%25' stop-color='%23102B4C'/%3E%3Cstop offset='100%25' stop-color='%230284C7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='210' rx='14' fill='url(%23g)'/%3E%3Cpath d='M0,155 Q300,115 600,155 T1200,145 L1200,210 L0,210 Z' fill='%23060A14' fill-opacity='0.55'/%3E%3Ctext x='600' y='96' text-anchor='middle' fill='%23FFFFFF' font-family='JetBrains Mono, Segoe UI, Arial, sans-serif' font-size='44' font-weight='700' letter-spacing='1'%3EMohammad Mahdi Dehghani%3C/text%3E%3Ctext x='600' y='136' text-anchor='middle' fill='%23BAE6FD' font-family='JetBrains Mono, Segoe UI, Arial, sans-serif' font-size='18' letter-spacing='0.5'%3EAI %26 Software Engineer  ·  Computer Vision  ·  LLM Systems  ·  Production AI%3C/text%3E%3C/svg%3E" alt="Mohammad Mahdi Dehghani" />
+<!-- SELF-CONTAINED SVG HERO BANNER (NO CAPSULE-RENDER DEPENDENCY) -->
+<svg width="100%" height="190" viewBox="0 0 1200 190" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mohammad Mahdi Dehghani">
+  <defs>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="1200" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080B16" />
+      <stop offset="50%" stop-color="#102B4C" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="190" rx="14" fill="url(#heroGrad)" />
+  <path d="M0 138 Q300 105 600 140 T1200 126 L1200 190 L0 190 Z" fill="#061224" fill-opacity="0.45" />
+  <text x="600" y="86" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="42" font-weight="700" letter-spacing="0.5">
+    Mohammad Mahdi Dehghani
+  </text>
+  <text x="600" y="126" text-anchor="middle" fill="#BAE6FD" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="500">
+    AI &amp; Software Engineer · Computer Vision · LLM Systems · Production AI
+  </text>
+</svg>
 
 <!-- ANIMATED TAGLINE -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3600&pause=1200&color=38BDF8&background=00000000&center=true&vCenter=true&width=720&lines=Research+%E2%86%92+Software+Engineering+%E2%86%92+Production+AI.;Computer+Vision+%7C+VLMs+%7C+LLM+Pipelines.;Building+Reliable%2C+Scalable+AI+Systems." alt="Animated Tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3600&pause=1200&color=38BDF8&background=00000000&center=true&vCenter=true&width=720&lines=Research+%E2%86%92+Software+Engineering+%E2%86%92+Production+AI.;Computer+Vision+%7C+VLMs+%7C+LLM+Pipelines.;Building+Reliable%2C+Scalable+AI+Systems." alt="Animated Tagline" />
 
 <br/><br/>
 
 <!-- SOCIAL & CONTACT ICONS -->
 <a href="https://github.com/mdehghani84" title="GitHub">
-  <img src="https://skillicons.dev/icons?i=github" height="46" alt="GitHub" />
+  <img src="https://skillicons.dev/icons?i=github" height="44" alt="GitHub" />
 </a>
 &nbsp;&nbsp;
 <a href="https://linkedin.com/in/mdehghani84" title="LinkedIn">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="46" alt="LinkedIn" />
+  <img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn" />
 </a>
 &nbsp;&nbsp;
 <a href="https://mdehghani.ir" title="Website">
-  <img src="https://img.shields.io/badge/WEB-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  <img src="https://img.shields.io/badge/-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
 </a>
 &nbsp;&nbsp;
 <a href="mailto:mahdi.dehghani1426@gmail.com" title="Email">
-  <img src="https://skillicons.dev/icons?i=gmail" height="46" alt="Email" />
+  <img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email" />
 </a>
 
 </div>
@@ -66,7 +82,41 @@
 
 <br/>
 
-### Core Stack &nbsp; <img src="https://img.shields.io/badge/CORE-0F172A?style=flat-square&logo=cpu&logoColor=38BDF8" alt="Core Logo" />
+### Capabilities
+
+<details>
+<summary><strong>▸ Vision & Multimodal Systems</strong></summary>
+<br/>
+
+- Designing end-to-end visual recognition, object detection, and image understanding pipelines.
+- Model fine-tuning, evaluation, and optimized inference graph export (`ONNX`).
+- Visual embeddings, similarity search, and structured document & image parsing workflows.
+
+</details>
+
+<details>
+<summary><strong>▸ LLM & Applied AI</strong></summary>
+<br/>
+
+- Grounded Retrieval-Augmented Generation (`RAG`) architectures with vector search (`Qdrant`).
+- Connecting vision-language models and structured outputs into software pipelines.
+- OpenAI-compatible model serving and prompt engineering workflows.
+
+</details>
+
+<details>
+<summary><strong>▸ Software Engineering & Infrastructure</strong></summary>
+<br/>
+
+- Clean, maintainable backend architecture and **REST API** development (`FastAPI`).
+- Integrating AI models into real-world software products with caching, queues, and async workflows.
+- Reproducible multi-container deployments with `Docker`, `PostgreSQL`, `Redis`, and `Nginx`.
+
+</details>
+
+<br/>
+
+### Core Stack
 
 <div align="center">
 
@@ -75,8 +125,8 @@
 
 <br/>
 
-<!-- ROW 2: 4 ICONS -->
-<img src="https://skillicons.dev/icons?i=postgres,redis,linux,git&perline=4" alt="Core Stack Row 2" />
+<!-- ROW 2: 5 ICONS (ADDED KUBERNETES FOR SOFTWARE ENGINEERING) -->
+<img src="https://skillicons.dev/icons?i=postgres,redis,linux,git,kubernetes&perline=5" alt="Core Stack Row 2" />
 
 <br/><br/>
 
