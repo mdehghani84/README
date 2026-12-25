@@ -1,121 +1,155 @@
-# 👋 Hi, I'm Mohammad Mahdi Dehghani
+&#x20;\<div align="center">
 
-<div align="center">
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=190&color=0:080B16,50:102B4C,100:087EAB&text=Mohammad%20Mahdi%20Dehghani&fontSize=34&fontColor=FFFFFF&fontAlignY=42&desc=AI%20Engineer%20%7C%20Computer%20Vision%20%26%20LLM%20Engineering&descSize=14&descAlignY=62&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=190\&color=0:080B16,50:102B4C,100:087EAB\&text=Mohammad%20Mahdi%20Dehghani\&fontSize=34\&fontColor=FFFFFF\&fontAlignY=42\&desc=AI%20Engineer%20%7C%20Computer%20Vision%20%26%20LLM%20Engineering\&descSize=14\&descAlignY=62\&animation=fadeIn)" />
 
-### AI Engineer | Computer Vision & LLM Engineering
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4500&pause=1800&color=38BDF8&center=true&vCenter=true&width=600&lines=Engineering+Intelligent+Systems.;Bridging+AI+Research+and+Real-World+Applications.;Computer+Vision+%7C+LLMs+%7C+AI+Engineering](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=14\&duration=4500\&pause=1800\&color=38BDF8\&center=true\&vCenter=true\&width=600\&lines=Engineering+Intelligent+Systems.;Bridging+AI+Research+and+Real-World+Applications.;Computer+Vision+%7C+LLMs+%7C+AI+Engineering)." />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Real-World+AI+Systems;Computer+Vision+%26+Deep+Learning;LLM+Engineering+%26+AI+Applications;Turning+Research+Into+Products" alt="Typing SVG" />
+\<br/>
 
-<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/mdehghani84)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahdi.dehghani1426@gmail.com)
+\
 
-</div>
 
----
-
-## 🧠 About Me
-
-I'm an **AI Engineer** passionate about building practical, intelligent systems that solve real-world problems.
-
-My work focuses on bridging the gap between AI research and production-ready applications, particularly in **Computer Vision, Large Language Models, and AI-powered systems**.
-
-I enjoy exploring modern architectures, experimenting with emerging models, and transforming ideas into scalable software solutions.
-
-- 🔭 Working on real-world AI and Machine Learning applications.
-- 👁️ Exploring Computer Vision, Image Embeddings, OCR, and Vision-Language Models.
-- 🤖 Building LLM-powered applications and exploring AI Agent architectures.
-- ⚙️ Developing AI backends and integrating models into production systems.
-- 📚 Continuously learning, researching, and experimenting with emerging AI technologies.
+\</div>
 
 ---
 
-## 🛠️ Tech Stack
+## `01` / ABOUT
 
-### Artificial Intelligence & Machine Learning
+I'm an **AI Engineer** focused on designing and developing intelligent systems at the intersection of **Computer Vision and Large Language Models**.
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</p>
+I enjoy transforming AI research into practical applications, developing vision-based recognition systems, building LLM-powered solutions, and integrating intelligent models into real-world software.
 
-### LLM & AI Engineering
+My interests lie in exploring modern AI technologies and engineering reliable, practical solutions to complex problems.
 
-<p>
-<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge"/>
-</p>
+```python
+class AIEngineer:
+    name = "Mohammad Mahdi Dehghani"
 
-### Backend & Infrastructure
+    focus = [
+        "Computer Vision",
+        "Large Language Models",
+        "AI Engineering"
+    ]
 
-<p>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
+    interests = [
+        "Vision-Language Models",
+        "Image Embeddings",
+        "OCR & Document Understanding",
+        "Model Fine-tuning",
+        "AI Application Development"
+    ]
+
+    philosophy = "Research → Engineering → Real-world Impact"
+```
 
 ---
 
-## 🚀 Featured Areas
+## `02` / CORE DOMAINS
 
-| Domain | Focus |
-|---|---|
-| 👁️ Computer Vision | Image Classification, Embeddings, OCR, VLM |
-| 🤖 LLM Engineering | Transformers, LLM Applications, AI Agents |
-| 🧬 Deep Learning | Neural Networks, Model Fine-tuning, PyTorch |
-| ⚙️ AI Engineering | Model Serving, APIs, Docker, Backend Systems |
+\<table> \<tr> \<td width="50%" valign="top">
 
----
+### ◈ Computer Vision
 
-## 📊 GitHub Statistics
+Building intelligent systems for visual recognition and image understanding.
 
-<div align="center">
+- Image Classification & Recognition
+- Image Embeddings & Similarity Search
+- Optical Character Recognition (OCR)
+- Vision-Language Models (VLMs)
+- Image Processing
+- Model Fine-tuning
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+\</td> \<td width="50%" valign="top">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+### ◈ Language Models & AI
 
-<br/>
+Engineering intelligent applications powered by modern language models.
 
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+- Large Language Models (LLMs)
+- Transformer Architectures
+- LLM Application Engineering
+- Retrieval-Augmented Generation (RAG)
+- Prompt Engineering
+- Model Integration & Serving
 
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-
-</div>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 📫 Let's Connect
+## `03` / TECHNOLOGY STACK
 
-I'm always interested in discussing AI, Machine Learning, Computer Vision, LLMs, and building meaningful technology.
+\<div align="center">
 
-<div align="center">
+**AI & Machine Learning**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad_Mahdi_Dehghani-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/mdehghani84)
+\<img src="[https://skillicons.dev/icons?i=python,pytorch,opencv,sklearn](https://skillicons.dev/icons?i=python,pytorch,opencv,sklearn)" />
 
-[![Email](https://img.shields.io/badge/Email-mahdi.dehghani1426%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahdi.dehghani1426@gmail.com)
+\<br/>
 
-<br/>
+**LLM & AI Ecosystem**
 
-**Building intelligent systems. Turning ideas into reality.**
+\<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square\&logo=huggingface\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=langchain\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square)" />
 
-</div>
+\<br/>\<br/>
+
+**Backend & Infrastructure**
+
+\<img src="[https://skillicons.dev/icons?i=fastapi,docker,postgres,git,linux](https://skillicons.dev/icons?i=fastapi,docker,postgres,git,linux)" />
+
+\</div>
+
+---
+
+## `04` / ENGINEERING INTERESTS
+
+```text
+01. Multimodal AI Systems
+02. Vision-Language Models
+03. Efficient Model Fine-tuning
+04. AI Research & Innovation
+05. AI Product Engineering
+06. Scalable Machine Learning Systems
+```
+
+---
+
+## `05` / GITHUB ACTIVITY
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mdehghani84&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=mdehghani84\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mdehghani84&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mdehghani84\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>\<br/>
+
+\<img width="75%" src="[https://streak-stats.demolab.com?user=mdehghani84&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mdehghani84\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## `06` / CONNECT
+
+\<div align="center">
+
+Interested in AI engineering, research, collaboration, and building meaningful technology.
+
+\<br/>
+
+
+
+
+
+\<br/>\<br/>
+
+**Building beyond the boundaries of intelligence.**
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=100&color=0:087EAB,50:102B4C,100:080B16&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=100\&color=0:087EAB,50:102B4C,100:080B16\&section=footer)"/>
+
+\</div>
