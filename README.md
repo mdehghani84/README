@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:090D16,45:1E293B,100:0284C7&text=Mohammad%20Mahdi%20Dehghani&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20Software%20Engineer%20%20%C2%B7%20%20Computer%20Vision%20%20%C2%B7%20%20LLM%20Systems%20%20%C2%B7%20%20Production%20AI&descSize=13&descAlignY=58&animation=fadeIn" alt="Hero Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:090D16,45:1E293B,100:0284C7&text=Mohammad%20Mahdi%20Dehghani&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%20%C2%B7%20%20Computer%20Vision%20%20%C2%B7%20%20LLM%20Systems%20%20%C2%B7%20%20Production%20AI&descSize=13&descAlignY=58&animation=fadeIn" alt="Hero Banner" />
 
 <!-- ANIMATED TAGLINE -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3800&pause=1400&color=38BDF8&background=00000000&center=true&vCenter=true&width=680&lines=Research+%E2%86%92+Software+Engineering+%E2%86%92+Production+AI.;Computer+Vision+%7C+VLMs+%7C+LLM+Pipelines.;Clean+Architecture.+Reliable+AI+Systems." alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3800&pause=1400&color=38BDF8&background=00000000&center=true&vCenter=true&width=680&lines=Research+%E2%86%92+Engineering+%E2%86%92+Production+AI.;Computer+Vision+%7C+VLMs+%7C+LLM+Pipelines.;Building+Reliable%2C+Scalable+AI+Systems." alt="Typing Animation" />
 
 <br/>
 
@@ -17,7 +17,7 @@
 
 ---
 
-> **Focus:** Combining software engineering discipline with vision and language models to ship maintainable, low-latency **Production AI** systems.
+> **Focus:** Turning vision and language models into low-latency, maintainable **Production AI** systems.
 
 <br/>
 
@@ -32,15 +32,15 @@
   </tr>
   <tr>
     <td><strong>Perception</strong></td>
-    <td>Visual recognition, embeddings, semantic retrieval, and applied vision workflows</td>
+    <td>Visual recognition, embeddings, semantic retrieval, and multimodal scene understanding</td>
   </tr>
   <tr>
     <td><strong>Reasoning</strong></td>
     <td>LLMs, VLMs, grounded RAG workflows, and tool-augmented pipelines</td>
   </tr>
   <tr>
-    <td><strong>Software &amp; Delivery</strong></td>
-    <td>Modular services, async inference APIs, caching, persistence, and resilient deployments</td>
+    <td><strong>Delivery</strong></td>
+    <td>Async inference APIs, containerized services, caching, and reliable storage</td>
   </tr>
 </table>
 
@@ -51,17 +51,17 @@
 ### Capabilities
 
 <details>
-<summary><strong>▸ Vision &amp; Multimodal Systems</strong></summary>
+<summary><strong>▸ Vision & Multimodal Systems</strong></summary>
 <br/>
 
 - Fine-tuning, benchmarking, and exporting optimized inference graphs (`ONNX`).
 - Representation learning, visual embeddings, and similarity search pipelines.
-- End-to-end applied vision pipelines for recognition, detection, and structured output.
+- Detection, classification, and structured visual attribute extraction across real-world imagery.
 
 </details>
 
 <details>
-<summary><strong>▸ LLM &amp; Applied AI</strong></summary>
+<summary><strong>▸ LLM & Applied AI</strong></summary>
 <br/>
 
 - Grounded `RAG` pipelines backed by vector indexing (`Qdrant`) and retrieval tuning.
@@ -72,11 +72,11 @@
 </details>
 
 <details>
-<summary><strong>▸ Software Engineering &amp; Infrastructure</strong></summary>
+<summary><strong>▸ Backend & Infrastructure</strong></summary>
 <br/>
 
-- Clean service boundaries, typed contracts, async APIs, and inference gateways with `FastAPI`.
-- Reproducible multi-service deployments, state/cache management, and observability using `Docker`, `PostgreSQL`, `Redis`, and `Nginx`.
+- High-throughput async APIs and inference gateways with `FastAPI`.
+- Reproducible multi-service deployments using `Docker`, `PostgreSQL`, `Redis`, and `Nginx`.
 
 </details>
 
@@ -107,7 +107,7 @@
 <!-- RELIABLE FOOTER -->
 <div align="center">
 
-<sub><strong>Open to AI &amp; software engineering roles, applied research, and technical collaborations.</strong></sub>
+<sub><strong>Open to AI engineering roles, applied research, and technical collaborations.</strong></sub>
 
 <br/><br/>
 
