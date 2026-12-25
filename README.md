@@ -8,15 +8,8 @@
 
 <br/>
 
-<!-- MODERN ICON ROW (ICONS8) -->
-<table>
-  <tr>
-    <td align="center" width="64"><a href="https://github.com/mdehghani84" title="GitHub"><img src="https://img.icons8.com/fluency/96/github.png" height="44" alt="GitHub" /></a></td>
-    <td align="center" width="64"><a href="https://linkedin.com/in/mdehghani84" title="LinkedIn"><img src="https://img.icons8.com/fluency/96/linkedin.png" height="44" alt="LinkedIn" /></a></td>
-    <td align="center" width="64"><a href="https://mdehghani.ir" title="Website"><img src="https://img.icons8.com/color/48/geography.png" height="44" alt="Website" /></a></td>
-    <td align="center" width="64"><a href="mailto:mahdi.dehghani1426@gmail.com" title="Email"><img src="https://img.icons8.com/fluency/96/gmail.png" height="44" alt="Email" /></a></td>
-  </tr>
-</table>
+<!-- MODERN ICON ROW (NO TABLE, NO UNDERLINE) -->
+<p align="center"><a href="https://github.com/mdehghani84"><img src="https://img.icons8.com/fluency/96/github.png" height="44" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;<a href="https://linkedin.com/in/mdehghani84"><img src="https://img.icons8.com/fluency/96/linkedin.png" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="https://mdehghani.ir"><img src="https://img.icons8.com/color/48/geography.png" height="44" alt="Website" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:mahdi.dehghani1426@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail.png" height="44" alt="Email" /></a></p>
 
 </div>
 
@@ -72,6 +65,7 @@
 <br/>
 
 - Grounded `RAG` pipelines backed by vector indexing (`Qdrant`) and retrieval tuning.
+- Model quantization (`INT4` / `INT8`, `Q4` / `Q8`) and efficient inference optimization.
 - Multimodal reasoning flows combining vision encoders with structured outputs.
 - OpenAI-compatible serving, prompt versioning, and reliable tool calling.
 
