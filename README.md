@@ -8,18 +8,37 @@
 
 <br/>
 
-<!-- COLORED ACTION BUTTONS WITH OFFICIAL ICONS -->
+<!-- MODERN ICON ROW (GITHUB / LINKEDIN / PORTFOLIO / EMAIL) -->
+<a href="https://github.com/mdehghani84" title="GitHub">
+  <img src="https://skillicons.dev/icons?i=github" height="44" alt="GitHub" />
+</a>
+&nbsp;&nbsp;
+<a href="https://linkedin.com/in/mdehghani84" title="LinkedIn">
+  <img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn" />
+</a>
+&nbsp;&nbsp;
+<a href="https://mdehghani.ir" title="Portfolio">
+  <img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" height="44" alt="Portfolio" />
+</a>
+&nbsp;&nbsp;
+<a href="mailto:mahdi.dehghani1426@gmail.com" title="Email">
+  <img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email" />
+</a>
+
+<br/><br/>
+
+<!-- SLEEK PILL LINKS WITH OFFICIAL ICONS -->
 <a href="https://github.com/mdehghani84">
-  <img src="https://img.shields.io/badge/GitHub-mdehghani84-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Badge" />
 </a>
 <a href="https://linkedin.com/in/mdehghani84">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
 </a>
 <a href="https://mdehghani.ir">
-  <img src="https://img.shields.io/badge/Portfolio-mdehghani.ir-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=safari&logoColor=38BDF8" alt="Portfolio Badge" />
 </a>
 <a href="mailto:mahdi.dehghani1426@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Badge" />
 </a>
 
 </div>
