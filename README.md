@@ -37,28 +37,28 @@
 
 ### Architecture
 
+<div align="center">
+
 <table>
   <tr>
-    <th width="20%">Layer</th>
-    <th width="42%">Focus</th>
-    <th width="38%">Stack</th>
+    <th width="25%">Layer</th>
+    <th width="75%">Focus</th>
   </tr>
   <tr>
     <td><strong>Perception</strong></td>
     <td>Visual recognition, image embeddings, similarity search, and document OCR</td>
-    <td><code>PyTorch</code> <code>OpenCV</code> <code>ONNX</code></td>
   </tr>
   <tr>
     <td><strong>Reasoning</strong></td>
     <td>Large language models, VLMs, RAG pipelines, and tool-use integration</td>
-    <td><code>Transformers</code> <code>Qdrant</code> <code>MCP</code></td>
   </tr>
   <tr>
     <td><strong>Delivery</strong></td>
     <td>Async inference APIs, containerized services, caching, and persistence</td>
-    <td><code>FastAPI</code> <code>Docker</code> <code>PostgreSQL</code> <code>Redis</code> <code>Nginx</code></td>
   </tr>
 </table>
+
+</div>
 
 <br/>
 
@@ -70,7 +70,7 @@
 
 - Model fine-tuning, evaluation, and optimized inference graph export (`ONNX`).
 - Image processing, feature extraction, and visual embedding pipelines.
-- End-to-end OCR and structured document understanding workflows.
+- End-to-end multimodal document parsing and structured information extraction.
 
 </details>
 
@@ -100,11 +100,12 @@
 <div align="center">
 
 <!-- OFFICIAL COLORED SKILL ICONS -->
-<img src="https://skillicons.dev/icons?i=python,pytorch,opencv,sklearn,fastapi,docker,postgres,redis,linux,git&perline=5" alt="Core Stack Icons" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,docker,postgres,redis,linux,git&perline=5" alt="Core Stack Icons" />
 
 <br/><br/>
 
 <!-- COLORED ECOSYSTEM BADGES WITH OFFICIAL LOGOS -->
+<img src="https://img.shields.io/badge/vLLM-111827?style=for-the-badge&logo=python&logoColor=38BDF8" alt="vLLM" />
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=181717" alt="Hugging Face" />
 <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime" />
 <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
