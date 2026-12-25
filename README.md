@@ -1,11 +1,13 @@
 <div align="center">
 
-<!-- RELIABLE ANIMATED HERO HEADER -->
-<h1>Mohammad Mahdi Dehghani</h1>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3500&pause=1200&color=0284C7&background=00000000&center=true&vCenter=true&width=720&lines=AI+%26+Software+Engineer+%C2%B7+Computer+Vision+%C2%B7+LLM+Systems;Research+%E2%86%92+Software+Engineering+%E2%86%92+Production+AI.;Building+Reliable%2C+Scalable+AI+Systems." alt="Animated Tagline" />
+<!-- RELIABLE GRAPHIC HERO HEADER -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=1&pause=10000&color=0284C7&background=00000000&center=true&vCenter=true&width=700&height=55&lines=Mohammad+Mahdi+Dehghani" alt="Mohammad Mahdi Dehghani" />
 
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3600&pause=1200&color=64748B&background=00000000&center=true&vCenter=true&width=720&height=30&lines=AI+%26+Software+Engineer+%C2%B7+Computer+Vision+%C2%B7+LLM+Systems;Research+%E2%86%92+Software+Engineering+%E2%86%92+Production+AI.;Building+Reliable%2C+Scalable+AI+Systems." alt="Animated Tagline" />
+
+<br/><br/>
 
 <!-- MODERN ICON ROW (GITHUB / LINKEDIN / WEBSITE / EMAIL) -->
 <a href="https://github.com/mdehghani84" title="GitHub">
@@ -95,13 +97,18 @@
 
 <div align="center">
 
-<!-- CORE ICONS (OPENCV REMOVED, HUGGING FACE ADDED) -->
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,docker,postgres,redis,linux,git&perline=5" alt="Core Stack Icons" />
+<!-- SYMMETRIC 5x2 GRID (OPENCV REPLACED BY HUGGING FACE) -->
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,docker&perline=5" alt="Core Stack Row 1" />
+<br/>
+<a href="https://huggingface.co" title="Hugging Face">
+  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" height="48" alt="Hugging Face" />
+</a>
+&nbsp;
+<img src="https://skillicons.dev/icons?i=postgres,redis,linux,git&perline=4" alt="Core Stack Row 2" />
 
 <br/><br/>
 
-<!-- COLORED ECOSYSTEM BADGES WITH OFFICIAL LOGOS -->
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=181717" alt="Hugging Face" />
+<!-- COLORED ECOSYSTEM BADGES -->
 <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime" />
 <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
 <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
@@ -113,7 +120,7 @@
 
 ---
 
-<!-- RELIABLE FOOTER -->
+<!-- CLEAN FOOTER -->
 <div align="center">
 
 <sub><strong>Open to AI engineering, software engineering, and technical collaborations.</strong></sub>
