@@ -1,30 +1,14 @@
 <div align="center">
 
-<!-- SELF-CONTAINED SVG HERO BANNER (NO CAPSULE-RENDER DEPENDENCY) -->
-<svg width="100%" height="190" viewBox="0 0 1200 190" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mohammad Mahdi Dehghani">
-  <defs>
-    <linearGradient id="heroGrad" x1="0" y1="0" x2="1200" y2="190" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#080B16" />
-      <stop offset="50%" stop-color="#102B4C" />
-      <stop offset="100%" stop-color="#0284C7" />
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="190" rx="14" fill="url(#heroGrad)" />
-  <path d="M0 138 Q300 105 600 140 T1200 126 L1200 190 L0 190 Z" fill="#061224" fill-opacity="0.45" />
-  <text x="600" y="86" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="42" font-weight="700" letter-spacing="0.5">
-    Mohammad Mahdi Dehghani
-  </text>
-  <text x="600" y="126" text-anchor="middle" fill="#BAE6FD" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="500">
-    AI &amp; Software Engineer · Computer Vision · LLM Systems · Production AI
-  </text>
-</svg>
+<!-- HERO BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:090D16,45:1E293B,100:0284C7&text=Mohammad%20Mahdi%20Dehghani&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%20%C2%B7%20%20Computer%20Vision%20%20%C2%B7%20%20LLM%20Systems%20%20%C2%B7%20%20Production%20AI&descSize=13&descAlignY=58&animation=fadeIn" alt="Hero Banner" />
 
 <!-- ANIMATED TAGLINE -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3600&pause=1200&color=38BDF8&background=00000000&center=true&vCenter=true&width=720&lines=Research+%E2%86%92+Software+Engineering+%E2%86%92+Production+AI.;Computer+Vision+%7C+VLMs+%7C+LLM+Pipelines.;Building+Reliable%2C+Scalable+AI+Systems." alt="Animated Tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3800&pause=1400&color=38BDF8&background=00000000&center=true&vCenter=true&width=680&lines=Research+%E2%86%92+Engineering+%E2%86%92+Production+AI.;Computer+Vision+%7C+VLMs+%7C+LLM+Pipelines.;Building+Reliable%2C+Scalable+AI+Systems." alt="Typing Animation" />
 
-<br/><br/>
+<br/>
 
-<!-- SOCIAL & CONTACT ICONS -->
+<!-- MODERN ICON ROW (GITHUB / LINKEDIN / WEBSITE / EMAIL) -->
 <a href="https://github.com/mdehghani84" title="GitHub">
   <img src="https://skillicons.dev/icons?i=github" height="44" alt="GitHub" />
 </a>
@@ -34,7 +18,7 @@
 </a>
 &nbsp;&nbsp;
 <a href="https://mdehghani.ir" title="Website">
-  <img src="https://img.shields.io/badge/-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  <img src="https://img.icons8.com/fluency/96/globe.png" height="44" alt="Website" />
 </a>
 &nbsp;&nbsp;
 <a href="mailto:mahdi.dehghani1426@gmail.com" title="Email">
@@ -47,38 +31,34 @@
 
 ---
 
-<div align="center">
-
-> **Focus:** Bridging **AI research** and **Software Engineering** to build reliable, **Production AI** systems.
-
-</div>
+> **Focus:** Designing intelligent systems that bridge research models and reliable, **Production AI** software.
 
 <br/>
-
-<div align="center">
 
 ### Architecture
 
 <table>
   <tr>
-    <th align="left">Layer</th>
-    <th align="left">Focus</th>
+    <th width="20%">Layer</th>
+    <th width="42%">Focus</th>
+    <th width="38%">Stack</th>
   </tr>
   <tr>
     <td><strong>Perception</strong></td>
-    <td>Computer vision, visual recognition, detection, embeddings, and multimodal understanding</td>
+    <td>Visual recognition, image embeddings, similarity search, and document OCR</td>
+    <td><code>PyTorch</code> <code>OpenCV</code> <code>ONNX</code></td>
   </tr>
   <tr>
     <td><strong>Reasoning</strong></td>
-    <td>Large language models, VLMs, grounded RAG pipelines, and tool-use integration</td>
+    <td>Large language models, VLMs, RAG pipelines, and tool-use integration</td>
+    <td><code>Transformers</code> <code>Qdrant</code> <code>MCP</code></td>
   </tr>
   <tr>
     <td><strong>Delivery</strong></td>
-    <td>Software engineering, REST APIs, containerized services, caching, and persistence</td>
+    <td>Async inference APIs, containerized services, caching, and persistence</td>
+    <td><code>FastAPI</code> <code>Docker</code> <code>PostgreSQL</code> <code>Redis</code> <code>Nginx</code></td>
   </tr>
 </table>
-
-</div>
 
 <br/>
 
@@ -88,9 +68,9 @@
 <summary><strong>▸ Vision & Multimodal Systems</strong></summary>
 <br/>
 
-- Designing end-to-end visual recognition, object detection, and image understanding pipelines.
 - Model fine-tuning, evaluation, and optimized inference graph export (`ONNX`).
-- Visual embeddings, similarity search, and structured document & image parsing workflows.
+- Image processing, feature extraction, and visual embedding pipelines.
+- End-to-end OCR and structured document understanding workflows.
 
 </details>
 
@@ -105,11 +85,10 @@
 </details>
 
 <details>
-<summary><strong>▸ Software Engineering & Infrastructure</strong></summary>
+<summary><strong>▸ Backend & Infrastructure</strong></summary>
 <br/>
 
-- Clean, maintainable backend architecture and **REST API** development (`FastAPI`).
-- Integrating AI models into real-world software products with caching, queues, and async workflows.
+- REST and async inference services built with `FastAPI`.
 - Reproducible multi-container deployments with `Docker`, `PostgreSQL`, `Redis`, and `Nginx`.
 
 </details>
@@ -120,32 +99,17 @@
 
 <div align="center">
 
-<!-- ROW 1: 5 ICONS -->
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,docker&perline=5" alt="Core Stack Row 1" />
-
-<br/>
-
-<!-- ROW 2: 5 ICONS (ADDED KUBERNETES FOR SOFTWARE ENGINEERING) -->
-<img src="https://skillicons.dev/icons?i=postgres,redis,linux,git,kubernetes&perline=5" alt="Core Stack Row 2" />
+<!-- OFFICIAL COLORED SKILL ICONS -->
+<img src="https://skillicons.dev/icons?i=python,pytorch,opencv,sklearn,fastapi,docker,postgres,redis,linux,git&perline=5" alt="Core Stack Icons" />
 
 <br/><br/>
 
-<!-- ECOSYSTEM BADGES -->
-<a href="https://huggingface.co">
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=181717" alt="Hugging Face" />
-</a>
-<a href="https://onnxruntime.ai">
-  <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime" />
-</a>
-<a href="https://qdrant.tech">
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
-</a>
-<a href="https://nginx.org">
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-</a>
-<a href="https://modelcontextprotocol.io">
-  <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
-</a>
+<!-- COLORED ECOSYSTEM BADGES WITH OFFICIAL LOGOS -->
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=181717" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime" />
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+<img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
 
 </div>
 
@@ -153,8 +117,13 @@
 
 ---
 
+<!-- RELIABLE FOOTER -->
 <div align="center">
 
-<sub><strong>Open to AI engineering, software engineering, and technical collaborations.</strong></sub>
+<sub><strong>Open to AI engineering, applied research, and technical collaborations.</strong></sub>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:0284C7,55:1E293B,100:090D16&reversal=true" alt="Footer Wave" />
 
 </div>
